@@ -1,17 +1,19 @@
 Processo concluido com sucesso. Resumo das ultimas noticias capturadas:
 
 * G1 Globo *
-1: Governo anuncia pacote de R$ 100 bilhões em 2ª etapa de ajuste fiscal
-2: Pacote prevê corte de emendas, freio nos gastos e aumento de impostos
+1: Veja quem vai pagar mais imposto com novo pacote de ajuste do governo
+2: Entenda o novo pacote de ajuste das contas públicas ponto a ponto
 
 * CNN Brasil *
-1: Governo apresenta novo pacote de ajuste fiscal com impacto de R$ 10...
-2: Tempos difíceis requerem medidas complexas, diz Trabuco sobre ajust...
+1: Contas caminham para equilíbrio com pacote, mas economistas veem de...
+2: Brasil é país pobre com tributação de rico, diz Marcos Lisboa à CNN
 
 * Times Brasil *
 1: Programas Semanais
 2: Parlatório Talks
 
 * Jovem Pan *
-1: Governo propõe corte de 30% nas emendas e prevê economia de R$ 78,4...
+1: ajuste fiscal                    
+                
+                ...
 2: Presidente reúne equipe econômica e líderes do governo antes do anú...
