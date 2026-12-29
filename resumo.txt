@@ -1,11 +1,11 @@
 Processo concluido com sucesso. Resumo das ultimas noticias capturadas:
 
 * G1 Globo *
-1: Após ataque a Cuba, Trump promete devastação em caso de retaliação
-2: Presidente de Cuba diz que buscará evitar escalada militar
+1: Em carta, Lula diz que ataques dos EUA contra Cuba são inaceitáveis
+2: Profunda preocupação: Brasil, Canadá e México divulgam nota conjunta
 
 * CNN Brasil *
-1: Trump ameaça Cuba com ataque avassalador em caso de retaliação
+1: Em discurso, presidente de Cuba volta a condenar ataques e nega neg...
 2: Trump admite à CNN que não havia sinal de ataque iminente de Cuba
 
 * Times Brasil *
@@ -16,4 +16,4 @@ Processo concluido com sucesso. Resumo das ultimas noticias capturadas:
 1: Ataque em Havana                    
                 
              ...
-2: Cuba anuncia rompimento de laços diplomáticos com os EUA após ataqu...
+2: Conselho de Segurança da ONU fará reunião de emergência sobre Cuba ...
